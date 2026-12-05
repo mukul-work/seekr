@@ -9,9 +9,9 @@ import (
 	"os"
 	"strings"
 
-	"github.com/mukul-work/golang-search-engine/internal/config"
-	"github.com/mukul-work/golang-search-engine/internal/db"
-	"github.com/mukul-work/golang-search-engine/internal/search"
+	"github.com/mukul-work/seekr/internal/config"
+	"github.com/mukul-work/seekr/internal/db"
+	"github.com/mukul-work/seekr/internal/search"
 )
 
 func main() {

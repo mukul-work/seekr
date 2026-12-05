@@ -3,7 +3,7 @@ package search
 import (
 	"strings"
 
-	"github.com/mukul-work/golang-search-engine/internal/indexer"
+	"github.com/mukul-work/seekr/internal/indexer"
 )
 
 // Segment is a run of text that either matches a search term or doesn't.

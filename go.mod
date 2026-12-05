@@ -1,4 +1,4 @@
-module github.com/mukul-work/golang-search-engine
+module github.com/mukul-work/seekr
 
 go 1.26.5
 

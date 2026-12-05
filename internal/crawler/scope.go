@@ -4,7 +4,7 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/mukul-work/golang-search-engine/internal/urlnorm"
+	"github.com/mukul-work/seekr/internal/urlnorm"
 )
 
 // anyHost in the allowlist means "do not restrict hosts".

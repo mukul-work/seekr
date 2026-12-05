@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mukul-work/golang-search-engine/internal/indexer"
+	"github.com/mukul-work/seekr/internal/indexer"
 	"golang.org/x/net/html"
 )
 

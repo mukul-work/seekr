@@ -61,8 +61,8 @@ A search engine built from scratch in Go: a concurrent web crawler, an indexer t
 ### Setup
 
 ```bash
-git clone https://github.com/mukul-work/golang-search-engine.git
-cd golang-search-engine
+git clone https://github.com/mukul-work/seekr.git
+cd seekr
 go mod download
 ```
 

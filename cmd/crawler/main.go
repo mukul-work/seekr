@@ -10,10 +10,10 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/mukul-work/golang-search-engine/internal/config"
-	"github.com/mukul-work/golang-search-engine/internal/crawler"
-	"github.com/mukul-work/golang-search-engine/internal/db"
-	"github.com/mukul-work/golang-search-engine/internal/logging"
+	"github.com/mukul-work/seekr/internal/config"
+	"github.com/mukul-work/seekr/internal/crawler"
+	"github.com/mukul-work/seekr/internal/db"
+	"github.com/mukul-work/seekr/internal/logging"
 )
 
 func main() {
