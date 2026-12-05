@@ -10,7 +10,7 @@ import (
 	"net/url"
 	"strconv"
 
-	"github.com/mukul-work/golang-search-engine/internal/search"
+	"github.com/mukul-work/seekr/internal/search"
 )
 
 // webFS holds the page template and static files, baked into the binary.

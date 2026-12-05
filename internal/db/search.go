@@ -3,7 +3,7 @@ package db
 import (
 	"context"
 
-	"github.com/mukul-work/golang-search-engine/internal/models"
+	"github.com/mukul-work/seekr/internal/models"
 )
 
 const searchQuery = `

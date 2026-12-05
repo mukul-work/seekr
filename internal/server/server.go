@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mukul-work/golang-search-engine/internal/search"
+	"github.com/mukul-work/seekr/internal/search"
 )
 
 const (

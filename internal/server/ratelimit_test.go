@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mukul-work/golang-search-engine/internal/search"
+	"github.com/mukul-work/seekr/internal/search"
 )
 
 var rlBase = time.Date(2026, 1, 1, 12, 0, 0, 0, time.UTC)

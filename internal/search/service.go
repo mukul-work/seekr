@@ -3,8 +3,8 @@ package search
 import (
 	"context"
 
-	"github.com/mukul-work/golang-search-engine/internal/indexer"
-	"github.com/mukul-work/golang-search-engine/internal/models"
+	"github.com/mukul-work/seekr/internal/indexer"
+	"github.com/mukul-work/seekr/internal/models"
 )
 
 const (

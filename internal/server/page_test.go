@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mukul-work/golang-search-engine/internal/models"
-	"github.com/mukul-work/golang-search-engine/internal/search"
+	"github.com/mukul-work/seekr/internal/models"
+	"github.com/mukul-work/seekr/internal/search"
 )
 
 func pageHandler(fs *fakeSearcher) http.Handler {

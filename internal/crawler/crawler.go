@@ -11,7 +11,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/mukul-work/golang-search-engine/internal/urlnorm"
+	"github.com/mukul-work/seekr/internal/urlnorm"
 )
 
 // PageIndexer is what the crawler needs from storage.

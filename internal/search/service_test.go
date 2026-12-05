@@ -8,7 +8,7 @@ import (
 	"sort"
 	"testing"
 
-	"github.com/mukul-work/golang-search-engine/internal/models"
+	"github.com/mukul-work/seekr/internal/models"
 )
 
 // fakeStore pretends `all` is every match, already ranked, and slices it the
