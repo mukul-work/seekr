@@ -206,8 +206,10 @@ func intParam(r *http.Request, name string, def int) (int, error) {
 const jsonContentType = "application/json; charset=utf-8"
 
 func writeJSON(w http.ResponseWriter, status int, v any) {
+	w.Header().Set("Cache-Control", "no-store")
 	// Marshal first: if encoding fails we can still send a clean 500, which is
 	// impossible once part of a body has been written.
+
 	body, err := json.Marshal(v)
 	if err != nil {
 		w.Header().Set("Content-Type", jsonContentType)
