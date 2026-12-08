@@ -256,3 +256,14 @@ func TestOverRealHTTP(t *testing.T) {
 		t.Errorf("unexpected response: %+v", got)
 	}
 }
+
+func TestSearch_ResponsesAreNotCacheable(t *testing.T) {
+	h := New(&fakeSearcher{res: search.Results{Page: 1, PerPage: 10}}, discardLogger()).Handler()
+
+	for _, target := range []string{"/api/search?q=go", "/api/search", "/healthz"} {
+		rec := do(h, http.MethodGet, target)
+		if got := rec.Header().Get("Cache-Control"); got != "no-store" {
+			t.Errorf("%s: Cache-Control = %q, want no-store", target, got)
+		}
+	}
+}
